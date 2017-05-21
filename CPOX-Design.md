@@ -1,4 +1,4 @@
-The CPOX project has examples of some useful techniques.
+The CPOX project uses multiple threads, event queues for thread communication, and event-driven state machines to implement control loops.
 
 ## Event-Driven State Machines
 
@@ -30,7 +30,7 @@ While the face monitoring state machine is running, a "Listen-and-Repeat" mode c
 
 **Serial RX**
 
-The application can communicate with an external serial device.  The protocol and device don't really matter for this demo.  The code just provides a starting point for working with a serial port.  For the sake of example, the serial device has a binary command format with an initial address byte, then a size byte, and finally 1-8 data bytes.  Here is the state machine for receiving incoming serial bytes and extracting commands from it:
+The application can communicate with an external serial device.  The protocol and device don't really matter for this demo.  The code just provides a starting point for working with a serial port.  For the sake of example, the serial device has a 3-character ASCII text command format with an initial header character 'C', then a command digit (0-3), and finally a value character (a-y).  A response has a similar format but begins with 'R'.  Here is the state machine for receiving incoming serial bytes and extracting commands from it:
 
 ![](https://github.com/mw0868/pox/blob/master/docs/fsm_cmd_rx.png)
 
