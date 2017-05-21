@@ -18,8 +18,14 @@ The default IP settings for the UDP server are 127.0.0.1 for a partner applicati
 * `rec` -- Recognize loaded phrase.
 * `repeat` -- Repeat loaded phrase.
 
+## Server Responses
+
+* 'tts 1' -- Speaking of phrase has completed.
+* 'rec 0' -- Recognition has completed with no match to the loaded phrase or a timeout.
+* 'rec 1' -- Recognition has completed with a match to the loaded phrase.
+
 ## GUI
 
-The GUI permits testing of all functions.  There are check boxes for enabling extra diagnostics when doing speech recognition.  A minimum score threshold and a timeout for a recognition operation can also be configured.  The bar above the **Min. Score** label shows audio volume.  The **Server Status** box will be green if the UDP server is working properly.  The boxes by the **Speak** and **Recognize** buttons will turn green while the respective operations are in progress.  The phrase to be spoken and recognized can be changed by click the **Edit** box.  Uncheck it to apply the new phrase.
+The GUI permits testing of all functions.  There are check boxes for enabling extra diagnostics when doing speech recognition.  A minimum score threshold and a timeout for a recognition operation can also be configured.  The bar above the **Min. Score** label shows audio volume.  The **Server Status** box will be green if the UDP server is working properly.  The boxes by the **Speak** and **Recognize** buttons will turn green while the respective operations are in progress.  The phrase to be spoken and recognized can be changed by click the **Edit** box.  Uncheck it to apply the new phrase.  The yellow window displays status.  The bottom edge of the window accepts resizing.
 
 ![](https://github.com/mwgit00/cpox/blob/master/docs/cpox_speech_mgr.png)
