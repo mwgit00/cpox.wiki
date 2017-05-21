@@ -1,14 +1,16 @@
-A command-line application launches a monitor window and displays status.
+## Console
 
-## Monitor Window
+A console application launches the control loop and a monitor window.  The console displays text status but no other interaction is done through the console.  The text messages can be useful for troubleshooting.
 
-After being launched from the command line, the application displays the live camera view in a window.  Boxes are drawn around detected facial features.  Status displays in the upper left display details for the current operating mode.
+## CPOX Monitor Window
 
+After being launched from the command line, the application displays the live camera view in a **CPOX Monitor** window.  Boxes are drawn around detected facial features.  Status displays in the upper left of the window show details for the current operating state.
 
+![](https://github.com/mwgit00/cpox/blob/master/docs/cpox_monitor_scr.png)
 
 ## Key Options
 
-The application can be controlled by clicking in the window to gain focus and then entering key presses.  The control keys are listed below.  This is also the help menu that is displayed in the console when "?" is pressed.
+The application can be controlled by clicking in the **CPOX Monitor** window to gain focus and then by entering key presses.  The control keys are listed below.  This is also the help menu that is displayed in the console when "?" is pressed.
 
     Q - Quit.
     ? - Display help.
