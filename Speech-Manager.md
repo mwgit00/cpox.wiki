@@ -12,9 +12,10 @@ The default IP settings for the UDP server are 127.0.0.1 for a partner applicati
 
 ## Server Commands
 
-    cancel -- Halts a recognition that's in progress.
-    load <phrase> -- Load a phrase for repetition and recognition.  No quotes are necessary.  Use single spaces.
-    say <phrase> -- Repeat any text after the say command.  No quotes are necessary.  Use single spaces.
-    rec -- Recognize loaded phrase.
-    repeat -- Repeat loaded phrase.
+* `cancel` -- Halts a recognition that's in progress.
+* `load <phrase>` -- Load a phrase for repetition and recognition.  No quotes are necessary.  Use single spaces.
+* `say <phrase>` -- Repeat any text after the say command.  No quotes are necessary.  Use single spaces.
+* `rec` -- Recognize loaded phrase.
+* `repeat` -- Repeat loaded phrase.
 
+![](https://github.com/mwgit00/cpox/blob/master/docs/cpox_speech_mgr.png)
